@@ -1,0 +1,20 @@
+## This 'attic section' self-documents this file's type and version.
+type: 'rosdoc2 config'
+version: 1
+
+---
+
+settings:
+    ## Generate the standard package index (package.xml metadata, README, CHANGELOG, ...).
+    generate_package_index: true
+
+    ## This package only defines interfaces: rosdoc2 documents them from the
+    ## .msg and .srv files, so there is no C++ or Python API to document.
+    always_run_doxygen: false
+    always_run_sphinx_apidoc: false
+
+builders:
+    - sphinx: {
+        name: 'map_msgs',
+        output_dir: ''
+    }

@@ -1,2 +1,7 @@
+# Send the description of the 2D projections of a 3D map.
+#
+# Despite their names, this service sends the descriptions, and SetMapProjections returns them.
+
+# The description of each projection.
 map_msgs/ProjectedMapInfo[] projected_maps_info
 ---

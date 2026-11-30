@@ -1,2 +1,6 @@
+# Get the description of the 2D projections of a 3D map.
+#
+# Despite their names, this service returns the descriptions, and ProjectedMapsInfo sends them.
 ---
+# The description of each projection.
 map_msgs/ProjectedMapInfo[] projected_maps_info
