@@ -1,3 +1,5 @@
 # Save the map to the filesystem
+
+# Path of the file to write.
 std_msgs/String filename
 ---

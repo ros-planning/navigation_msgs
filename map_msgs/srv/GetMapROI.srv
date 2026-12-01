@@ -1,6 +1,11 @@
+# Get a region of interest (ROI) of a map published as a nav_msgs/OccupancyGrid.
+
+# Position of the region of interest, in meters.
 float64 x
 float64 y
+# Size of the region of interest along x and y, in meters.
 float64 l_x
 float64 l_y
 ---
+# The part of the map in the region of interest.
 nav_msgs/OccupancyGrid sub_map

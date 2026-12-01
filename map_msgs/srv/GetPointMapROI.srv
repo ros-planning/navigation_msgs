@@ -1,3 +1,6 @@
+# Get a region of interest (ROI) of a map stored as a point cloud.
+
+# Position of the region of interest, in meters.
 float64 x
 float64 y
 float64 z
@@ -6,4 +9,5 @@ float64 l_x  # if r == 0, length of AABB on x
 float64 l_y  # if r == 0, length of AABB on y
 float64 l_z  # if r == 0, length of AABB on z
 ---
+# The points of the map in the region of interest.
 sensor_msgs/PointCloud2 sub_map
